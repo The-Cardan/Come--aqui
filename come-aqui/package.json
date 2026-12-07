@@ -1,0 +1,17 @@
+{
+  "name": "come-aqui-pos",
+  "version": "1.0.0",
+  "description": "Come Aquí – Sistema web de ventas y facturación (POS) para restaurante de comida rápida",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "reset-db": "node --disable-warning=ExperimentalWarning src/seed.js --reset",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "author": "Carlos Daniel Morillo Encarnación, Carlos Daniel Dotel Navarro",
+  "license": "UNLICENSED"
+}
